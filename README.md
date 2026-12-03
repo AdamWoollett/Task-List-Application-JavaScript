@@ -25,3 +25,6 @@ Task-List-Application-JavaScript/
 ├─ script.js                       # Script file for page function.
 └─ style.css                       # Styling for the page.
 ```
+
+## Installation
+The project files can be downloaded as-is, and the website can be launched by opening index.html in a web browser.
